@@ -1,0 +1,8 @@
+.env
+.python/
+.venv/
+.ipynb_checkpoints/
+elexon_cache/
+era5_cache/
+tier2a_outputs/
+__pycache__/
